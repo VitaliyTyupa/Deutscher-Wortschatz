@@ -1,0 +1,2581 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "noun-anwendungsfall",
+      "lemma": "Anwendungsfall",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Anwendungsfälle",
+      "translationsUk": [
+        "сценарій використання",
+        "практичний випадок застосування"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Anwendungsfall",
+        "Anwendungsfälle",
+        "Anwendungsfällen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 42
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-entscheidungstrichter",
+      "lemma": "Entscheidungstrichter",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Entscheidungstrichter",
+      "translationsUk": [
+        "воронка ухвалення рішень",
+        "поетапний фільтр для рішень"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Entscheidungstrichter"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": "У джерелі вжито як робочу назву для процесу відбору AI-сценаріїв."
+    },
+    {
+      "id": "noun-entscheidungsgremium",
+      "lemma": "Entscheidungsgremium",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Entscheidungsgremien",
+      "translationsUk": [
+        "орган ухвалення рішень",
+        "комітет, що ухвалює рішення"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Entscheidungsgremium"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-entscheidung",
+      "lemma": "Entscheidung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Entscheidungen",
+      "translationsUk": [
+        "рішення",
+        "ухвалення рішення"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Entscheidung",
+        "Entscheidungen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": "Додано через професійні колокації Entscheidungstrichter, Entscheidungsmatrix, Entscheidungsgremium."
+    },
+    {
+      "id": "noun-entscheidungmatrix",
+      "lemma": "Entscheidungsmatrix",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Entscheidungsmatrizen",
+      "translationsUk": [
+        "матриця ухвалення рішень"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Entscheidungsmatrix"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-bewerten",
+      "lemma": "bewerten",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "bewertete",
+        "perfect": "hat bewertet"
+      },
+      "translationsUk": [
+        "оцінювати"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "bewerten",
+        "bewertet",
+        "bewertete",
+        "bewertet wurde"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 10
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-beurteilen",
+      "lemma": "beurteilen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "beurteilte",
+        "perfect": "hat beurteilt"
+      },
+      "translationsUk": [
+        "оцінювати",
+        "давати оцінку"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "beurteilen",
+        "beurteilt",
+        "zu beurteilen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 7
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-bewertungssystem",
+      "lemma": "Bewertungssystem",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Bewertungssysteme",
+      "translationsUk": [
+        "система оцінювання"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "Bewertungssystem"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kriterium",
+      "lemma": "Kriterium",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Kriterien",
+      "translationsUk": [
+        "критерій"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "Kriterium",
+        "Kriterien"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kenngroesse",
+      "lemma": "Kenngröße",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Kenngrößen",
+      "translationsUk": [
+        "показник",
+        "вимірювана величина"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "Kenngrößen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-score",
+      "lemma": "Score",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Scores",
+      "translationsUk": [
+        "бал",
+        "підсумкова оцінка"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "Score"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-gewichtung",
+      "lemma": "Gewichtung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Gewichtungen",
+      "translationsUk": [
+        "зважування",
+        "призначення ваги критеріям"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "Gewichtung",
+        "Gewichtungen",
+        "Gewichtungsskala",
+        "Wichtungspunkten"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 9
+      },
+      "status": "approved",
+      "notes": "SurfaceForms містить похідні форми з джерела, бо вони вжиті в межах тієї самої ідеї зважування критеріїв."
+    },
+    {
+      "id": "adjective-qualitativ",
+      "lemma": "qualitativ",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "якісний",
+        "за якісними критеріями"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "qualitativ",
+        "qualitativer",
+        "qualitative"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-quantitativ",
+      "lemma": "quantitativ",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "кількісний",
+        "за кількісними критеріями"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання й пріоритезація",
+      "surfaceForms": [
+        "quantitativ"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-sinnhaftigkeit",
+      "lemma": "Sinnhaftigkeit",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "доцільність",
+        "наявність сенсу"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "доцільність і цінність",
+      "surfaceForms": [
+        "Sinnhaftigkeit"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-mehrwert",
+      "lemma": "Mehrwert",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Mehrwerte",
+      "translationsUk": [
+        "додана цінність",
+        "користь"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "доцільність і цінність",
+      "surfaceForms": [
+        "Mehrwert"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 9
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-benefit",
+      "lemma": "Benefit",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Benefits",
+      "translationsUk": [
+        "вигода",
+        "користь"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "доцільність і цінність",
+      "surfaceForms": [
+        "Benefit"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-schmerzpunkt",
+      "lemma": "Schmerzpunkt",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Schmerzpunkte",
+      "translationsUk": [
+        "болюча точка",
+        "проблемне місце"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "доцільність і цінність",
+      "surfaceForms": [
+        "Schmerzpunkte"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kritikalitaet",
+      "lemma": "Kritikalität",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "критичність",
+        "ступінь критичності"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "ризик і критичність",
+      "surfaceForms": [
+        "Kritikalität"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-use-case",
+      "lemma": "Use Case",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Use Cases",
+      "translationsUk": [
+        "сценарій використання"
+      ],
+      "topic": "entscheidungen-bewertung",
+      "cluster": "оцінювання сценаріїв використання",
+      "surfaceForms": [
+        "Use Case",
+        "Use Cases"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 9
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-schulungsvideo",
+      "lemma": "Schulungsvideo",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Schulungsvideos",
+      "translationsUk": [
+        "навчальне відео"
+      ],
+      "topic": "arbeit-karriere",
+      "cluster": "навчальні матеріали",
+      "surfaceForms": [
+        "Schulungsvideo",
+        "Schulungsvideos"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-produktschulung",
+      "lemma": "Produktschulung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Produktschulungen",
+      "translationsUk": [
+        "навчання щодо продукту"
+      ],
+      "topic": "arbeit-karriere",
+      "cluster": "навчальні матеріали",
+      "surfaceForms": [
+        "Produktschulung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-grundlage",
+      "lemma": "Grundlage",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Grundlagen",
+      "translationsUk": [
+        "основа",
+        "базові знання"
+      ],
+      "topic": "arbeit-karriere",
+      "cluster": "навчальні матеріали",
+      "surfaceForms": [
+        "Grundlage",
+        "Grundlagen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-erfolgskontrolle",
+      "lemma": "Erfolgskontrolle",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Erfolgskontrollen",
+      "translationsUk": [
+        "контроль успішності",
+        "перевірка результату навчання"
+      ],
+      "topic": "arbeit-karriere",
+      "cluster": "навчальні матеріали",
+      "surfaceForms": [
+        "Erfolgskontrolle"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-fragebogen",
+      "lemma": "Fragebogen",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Fragebögen",
+      "translationsUk": [
+        "анкета",
+        "опитувальник"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Fragebogen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-rueckmeldung",
+      "lemma": "Rückmeldung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Rückmeldungen",
+      "translationsUk": [
+        "зворотний зв’язок",
+        "відгук"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Rückmeldung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-umfrage",
+      "lemma": "Umfrage",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Umfragen",
+      "translationsUk": [
+        "опитування"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Umfrage"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-bemerkungsfeld",
+      "lemma": "Bemerkungsfeld",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Bemerkungsfelder",
+      "translationsUk": [
+        "поле для приміток",
+        "поле для коментаря"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Bemerkungsfeld"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-hinweisfeld",
+      "lemma": "Hinweisfeld",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Hinweisfelder",
+      "translationsUk": [
+        "поле для вказівок",
+        "поле для зауважень"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Hinweisfeld"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-verbesserungsvorschlag",
+      "lemma": "Verbesserungsvorschlag",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Verbesserungsvorschläge",
+      "translationsUk": [
+        "пропозиція щодо покращення"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "зворотний зв’язок",
+      "surfaceForms": [
+        "Verbesserungsvorschlag"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-gremium",
+      "lemma": "Gremium",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Gremien",
+      "translationsUk": [
+        "комісія",
+        "робочий орган",
+        "колегіальний орган"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "команди й органи",
+      "surfaceForms": [
+        "Gremium"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-gruppenarbeit",
+      "lemma": "Gruppenarbeit",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Gruppenarbeiten",
+      "translationsUk": [
+        "групова робота"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "команди й органи",
+      "surfaceForms": [
+        "Gruppenarbeit"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kompetenzteam",
+      "lemma": "Kompetenzteam",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Kompetenzteams",
+      "translationsUk": [
+        "команда компетенції",
+        "експертна команда"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "команди й органи",
+      "surfaceForms": [
+        "Kompetenzteam"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 5
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-fachbereich",
+      "lemma": "Fachbereich",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Fachbereiche",
+      "translationsUk": [
+        "профільний підрозділ",
+        "фахова область"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "організаційні підрозділи",
+      "surfaceForms": [
+        "Fachbereich",
+        "Fachbereichen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-vorstand",
+      "lemma": "Vorstand",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Vorstände",
+      "translationsUk": [
+        "правління",
+        "керівний орган"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "організаційні підрозділи",
+      "surfaceForms": [
+        "Vorstand"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-geschaeftsfuehrung",
+      "lemma": "Geschäftsführung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Geschäftsführungen",
+      "translationsUk": [
+        "керівництво компанії",
+        "дирекція"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "організаційні підрозділи",
+      "surfaceForms": [
+        "Geschäftsführern",
+        "Geschäftsführung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-managementebene",
+      "lemma": "Managementebene",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Managementebenen",
+      "translationsUk": [
+        "рівень менеджменту",
+        "управлінський рівень"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "організаційні підрозділи",
+      "surfaceForms": [
+        "Managementebene"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-wirtschaftlichkeit",
+      "lemma": "Wirtschaftlichkeit",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "економічна доцільність",
+        "рентабельність"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Wirtschaftlichkeit"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-wirtschaftlich",
+      "lemma": "wirtschaftlich",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "економічний",
+        "економічно доцільний"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "wirtschaftlich",
+        "wirtschaftlichen",
+        "wirtschaftlicher"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-investition",
+      "lemma": "Investition",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Investitionen",
+      "translationsUk": [
+        "інвестиція",
+        "вкладення коштів"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Investition"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-zeitersparnis",
+      "lemma": "Zeitersparnis",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Zeitersparnisse",
+      "translationsUk": [
+        "економія часу"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Zeitersparnis"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kostenreduktion",
+      "lemma": "Kostenreduktion",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Kostenreduktionen",
+      "translationsUk": [
+        "зменшення витрат",
+        "скорочення витрат"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Kostenreduktion"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-einsparpotenzial",
+      "lemma": "Einsparpotenzial",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Einsparpotenziale",
+      "translationsUk": [
+        "потенціал економії"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Einsparpotenzial"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-umsatzsteigerung",
+      "lemma": "Umsatzsteigerung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Umsatzsteigerungen",
+      "translationsUk": [
+        "зростання обороту",
+        "збільшення виручки"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Umsatzsteigerung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kostenfaktor",
+      "lemma": "Kostenfaktor",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Kostenfaktoren",
+      "translationsUk": [
+        "фактор витрат"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "економічна оцінка",
+      "surfaceForms": [
+        "Kostenfaktor"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-kundenakzeptanz",
+      "lemma": "Kundenakzeptanz",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "прийняття клієнтами",
+        "клієнтська прийнятність"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "прийняття й впровадження",
+      "surfaceForms": [
+        "Kundenakzeptanz"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-akzeptanz",
+      "lemma": "Akzeptanz",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "прийняття",
+        "готовність прийняти"
+      ],
+      "topic": "unternehmen-wirtschaft",
+      "cluster": "прийняття й впровадження",
+      "surfaceForms": [
+        "Akzeptanz"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 7
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-umsetzung",
+      "lemma": "Umsetzung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Umsetzungen",
+      "translationsUk": [
+        "реалізація",
+        "впровадження"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "реалізація проєктів",
+      "surfaceForms": [
+        "Umsetzung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-umsetzen",
+      "lemma": "umsetzen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "setzte um",
+        "perfect": "hat umgesetzt"
+      },
+      "translationsUk": [
+        "реалізовувати",
+        "впроваджувати"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "реалізація проєктів",
+      "surfaceForms": [
+        "umsetzen",
+        "umzusetzen",
+        "umgesetzt"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 8
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-anbinden",
+      "lemma": "anbinden",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "band an",
+        "perfect": "hat angebunden"
+      },
+      "translationsUk": [
+        "під’єднувати",
+        "інтегрувати через інтерфейс"
+      ],
+      "topic": "it-software",
+      "cluster": "інтеграція систем",
+      "surfaceForms": [
+        "anbinden"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-schnittstelle",
+      "lemma": "Schnittstelle",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Schnittstellen",
+      "translationsUk": [
+        "інтерфейс",
+        "точка інтеграції"
+      ],
+      "topic": "it-software",
+      "cluster": "інтеграція систем",
+      "surfaceForms": [
+        "Schnittstelle",
+        "Schnittpunkte",
+        "Schnittmengen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 4
+      },
+      "status": "approved",
+      "notes": "У джерелі поряд із Schnittstelle також ужито близькі, але розмовно неточні Schnittpunkte/Schnittmengen щодо точок інтеграції даних."
+    },
+    {
+      "id": "verb-verknuepfen",
+      "lemma": "verknüpfen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "verknüpfte",
+        "perfect": "hat verknüpft"
+      },
+      "translationsUk": [
+        "пов’язувати",
+        "з’єднувати"
+      ],
+      "topic": "it-software",
+      "cluster": "інтеграція систем",
+      "surfaceForms": [
+        "verknüpfen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-zwischenspeichern",
+      "lemma": "zwischenspeichern",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "speicherte zwischen",
+        "perfect": "hat zwischengespeichert"
+      },
+      "translationsUk": [
+        "тимчасово зберігати",
+        "зберігати проміжний стан"
+      ],
+      "topic": "it-software",
+      "cluster": "інтеграція систем",
+      "surfaceForms": [
+        "zwischenspeichern",
+        "abspeichern"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": "У джерелі abspeichern ужито в контексті проміжного збереження даних у Webforms."
+    },
+    {
+      "id": "noun-webansicht",
+      "lemma": "Webansicht",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Webansichten",
+      "translationsUk": [
+        "вебперегляд",
+        "вебподання"
+      ],
+      "topic": "it-software",
+      "cluster": "інтеграція систем",
+      "surfaceForms": [
+        "Webansicht"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-prompt",
+      "lemma": "Prompt",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Prompts",
+      "translationsUk": [
+        "промпт",
+        "інструкція для мовної моделі"
+      ],
+      "topic": "daten-ki",
+      "cluster": "мовні моделі й промпти",
+      "surfaceForms": [
+        "Prompt",
+        "Prompts"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 10
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-prompting",
+      "lemma": "Prompting",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "translationsUk": [
+        "промптинг",
+        "формулювання інструкцій для AI"
+      ],
+      "topic": "daten-ki",
+      "cluster": "мовні моделі й промпти",
+      "surfaceForms": [
+        "Prompting",
+        "Session Prompting"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-llm-modell",
+      "lemma": "LLM-Modell",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "LLM-Modelle",
+      "translationsUk": [
+        "LLM-модель",
+        "велика мовна модель"
+      ],
+      "topic": "daten-ki",
+      "cluster": "мовні моделі й промпти",
+      "surfaceForms": [
+        "KI-Modell",
+        "L.L.M. Modell"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 7
+      },
+      "status": "approved",
+      "notes": "У джерелі здебільшого вжито KI-Modell; L.L.M. Modell розірвано службовими рядками транскрипту."
+    },
+    {
+      "id": "noun-rag-system",
+      "lemma": "RAG-System",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "RAG-Systeme",
+      "translationsUk": [
+        "RAG-система",
+        "система генерації з пошуком у джерелах"
+      ],
+      "topic": "daten-ki",
+      "cluster": "пошук і генерація з даних",
+      "surfaceForms": [
+        "RAC System",
+        "RAK Datenbank"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "review",
+      "notes": "У транскрипті, імовірно, помилково розпізнано RAG як RAC/RAK; перевірити термін за аудіо."
+    },
+    {
+      "id": "noun-suchmaschine",
+      "lemma": "Suchmaschine",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Suchmaschinen",
+      "translationsUk": [
+        "пошукова система"
+      ],
+      "topic": "daten-ki",
+      "cluster": "пошук і генерація з даних",
+      "surfaceForms": [
+        "Suchmaschine"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-suchergebnis",
+      "lemma": "Suchergebnis",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Suchergebnisse",
+      "translationsUk": [
+        "результат пошуку"
+      ],
+      "topic": "daten-ki",
+      "cluster": "пошук і генерація з даних",
+      "surfaceForms": [
+        "Suchergebnis"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-suchauftrag",
+      "lemma": "Suchauftrag",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Suchaufträge",
+      "translationsUk": [
+        "пошуковий запит",
+        "завдання на пошук"
+      ],
+      "topic": "daten-ki",
+      "cluster": "пошук і генерація з даних",
+      "surfaceForms": [
+        "Suchauftrag"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-anfrage",
+      "lemma": "Anfrage",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Anfragen",
+      "translationsUk": [
+        "запит"
+      ],
+      "topic": "daten-ki",
+      "cluster": "пошук і генерація з даних",
+      "surfaceForms": [
+        "Anfrage",
+        "Anfragen",
+        "User-Anfragen",
+        "User nachfrage"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 9
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-quelle",
+      "lemma": "Quelle",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Quellen",
+      "translationsUk": [
+        "джерело"
+      ],
+      "topic": "daten-ki",
+      "cluster": "джерела даних",
+      "surfaceForms": [
+        "Quelle",
+        "Quellen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 17
+      },
+      "status": "approved",
+      "notes": "Додано через професійні колокації Datenquelle, Fachinformationsquelle, mehrere Quellen."
+    },
+    {
+      "id": "noun-datengrundlage",
+      "lemma": "Datengrundlage",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Datengrundlagen",
+      "translationsUk": [
+        "основа даних",
+        "набір даних як підстава"
+      ],
+      "topic": "daten-ki",
+      "cluster": "джерела даних",
+      "surfaceForms": [
+        "Datengrundlagen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-wissensspeicher",
+      "lemma": "Wissensspeicher",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Wissensspeicher",
+      "translationsUk": [
+        "сховище знань"
+      ],
+      "topic": "daten-ki",
+      "cluster": "джерела даних",
+      "surfaceForms": [
+        "Wissensspeicher"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-datenverfuegbarkeit",
+      "lemma": "Datenverfügbarkeit",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "доступність даних",
+        "наявність даних"
+      ],
+      "topic": "daten-ki",
+      "cluster": "якість і доступність даних",
+      "surfaceForms": [
+        "Datenverfügbarkeit"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-datenqualitaet",
+      "lemma": "Datenqualität",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "якість даних"
+      ],
+      "topic": "daten-ki",
+      "cluster": "якість і доступність даних",
+      "surfaceForms": [
+        "Datenqualität"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-valide",
+      "lemma": "valide",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "валідний",
+        "обґрунтований",
+        "коректний"
+      ],
+      "topic": "daten-ki",
+      "cluster": "якість і доступність даних",
+      "surfaceForms": [
+        "valide",
+        "valides"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 5
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-gewaehrleisten",
+      "lemma": "gewährleisten",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "gewährleistete",
+        "perfect": "hat gewährleistet"
+      },
+      "translationsUk": [
+        "забезпечувати",
+        "гарантувати"
+      ],
+      "topic": "daten-ki",
+      "cluster": "якість і доступність даних",
+      "surfaceForms": [
+        "gewährleistet"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-datenmodell",
+      "lemma": "Datenmodell",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Datenmodelle",
+      "translationsUk": [
+        "модель даних"
+      ],
+      "topic": "daten-ki",
+      "cluster": "моделювання даних",
+      "surfaceForms": [
+        "Datenmodell",
+        "Datenmodells"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-normalisierung",
+      "lemma": "Normalisierung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Normalisierungen",
+      "translationsUk": [
+        "нормалізація"
+      ],
+      "topic": "daten-ki",
+      "cluster": "моделювання даних",
+      "surfaceForms": [
+        "Normalisierung",
+        "normalisiert"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": "Partizip normalisiert збережено як surface form до поняття нормалізації даних."
+    },
+    {
+      "id": "noun-schluesselbeziehung",
+      "lemma": "Schlüsselbeziehung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Schlüsselbeziehungen",
+      "translationsUk": [
+        "зв’язок за ключем",
+        "ключовий зв’язок між даними"
+      ],
+      "topic": "daten-ki",
+      "cluster": "моделювання даних",
+      "surfaceForms": [
+        "Schlüsselbeziehung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-metadaten",
+      "lemma": "Metadaten",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Metadaten",
+      "translationsUk": [
+        "метадані"
+      ],
+      "topic": "daten-ki",
+      "cluster": "моделювання даних",
+      "surfaceForms": [
+        "Metadaten",
+        "Metadata"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": "Pluralwort."
+    },
+    {
+      "id": "noun-hauptebene",
+      "lemma": "Hauptebene",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Hauptebenen",
+      "translationsUk": [
+        "головний рівень",
+        "основний рівень класифікації"
+      ],
+      "topic": "daten-ki",
+      "cluster": "моделювання даних",
+      "surfaceForms": [
+        "Hauptebene"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-data-warehouse",
+      "lemma": "Data Warehouse",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Data Warehouses",
+      "translationsUk": [
+        "сховище даних",
+        "Data Warehouse"
+      ],
+      "topic": "daten-ki",
+      "cluster": "сховища й бази даних",
+      "surfaceForms": [
+        "Data Warehouse",
+        "Data Warehouses",
+        "Datenwarehouse"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": "Datenwarehouse нормалізовано до Data Warehouse."
+    },
+    {
+      "id": "noun-data-mart",
+      "lemma": "Data Mart",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Data Marts",
+      "translationsUk": [
+        "вітрина даних",
+        "тематичний піднабір даних"
+      ],
+      "topic": "daten-ki",
+      "cluster": "сховища й бази даних",
+      "surfaceForms": [
+        "Data Marts"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-datenbankmanagementsystem",
+      "lemma": "Datenbankmanagementsystem",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Datenbankmanagementsysteme",
+      "translationsUk": [
+        "система керування базами даних"
+      ],
+      "topic": "daten-ki",
+      "cluster": "сховища й бази даних",
+      "surfaceForms": [
+        "Datenbankmanagementsystem"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-vektor",
+      "lemma": "Vektor",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Vektoren",
+      "translationsUk": [
+        "вектор"
+      ],
+      "topic": "daten-ki",
+      "cluster": "векторизація",
+      "surfaceForms": [
+        "Vektor",
+        "Vektoren"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-vektorisieren",
+      "lemma": "vektorisieren",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "vektorisierte",
+        "perfect": "hat vektorisiert"
+      },
+      "translationsUk": [
+        "векторизувати",
+        "перетворювати на вектори"
+      ],
+      "topic": "daten-ki",
+      "cluster": "векторизація",
+      "surfaceForms": [
+        "Vektorisieren"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-sql-anfrage",
+      "lemma": "SQL-Anfrage",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "SQL-Anfragen",
+      "translationsUk": [
+        "SQL-запит"
+      ],
+      "topic": "daten-ki",
+      "cluster": "SQL і подання даних",
+      "surfaceForms": [
+        "SQL-Anfrage",
+        "S.Q.L. Select"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": "S.Q.L. Select нормалізовано до ширшого SQL-Anfrage."
+    },
+    {
+      "id": "noun-view",
+      "lemma": "View",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Views",
+      "translationsUk": [
+        "подання бази даних",
+        "view"
+      ],
+      "topic": "daten-ki",
+      "cluster": "SQL і подання даних",
+      "surfaceForms": [
+        "View",
+        "Views"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-vorfiltern",
+      "lemma": "vorfiltern",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "filterte vor",
+        "perfect": "hat vorgefiltert"
+      },
+      "translationsUk": [
+        "попередньо фільтрувати"
+      ],
+      "topic": "daten-ki",
+      "cluster": "SQL і подання даних",
+      "surfaceForms": [
+        "vorgefiltert"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-data-mining",
+      "lemma": "Data Mining",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "translationsUk": [
+        "інтелектуальний аналіз даних",
+        "data mining"
+      ],
+      "topic": "daten-ki",
+      "cluster": "аналіз даних",
+      "surfaceForms": [
+        "Data Mining"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-zusammenhang",
+      "lemma": "Zusammenhang",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Zusammenhänge",
+      "translationsUk": [
+        "зв’язок",
+        "взаємозв’язок"
+      ],
+      "topic": "daten-ki",
+      "cluster": "аналіз даних",
+      "surfaceForms": [
+        "Zusammenhänge",
+        "zusammengehören",
+        "zusammenbringen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": "У джерелі поняття вжито щодо виявлення зв’язків між даними."
+    },
+    {
+      "id": "noun-compliance",
+      "lemma": "Compliance",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "комплаєнс",
+        "дотримання вимог"
+      ],
+      "topic": "recht-compliance",
+      "cluster": "вимоги й ризики",
+      "surfaceForms": [
+        "Compliance"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-datenschutz",
+      "lemma": "Datenschutz",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "translationsUk": [
+        "захист даних"
+      ],
+      "topic": "recht-compliance",
+      "cluster": "вимоги й ризики",
+      "surfaceForms": [
+        "Datenschutz",
+        "Compliance-Datenschutz"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-it-sicherheitsmassnahme",
+      "lemma": "IT-Sicherheitsmaßnahme",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "IT-Sicherheitsmaßnahmen",
+      "translationsUk": [
+        "захід ІТ-безпеки"
+      ],
+      "topic": "recht-compliance",
+      "cluster": "вимоги й ризики",
+      "surfaceForms": [
+        "IT-Sicherheitsmaßnahmen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-sich-beschaeftigen-mit",
+      "lemma": "sich beschäftigen mit",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "beschäftigte sich mit",
+        "perfect": "hat sich mit ... beschäftigt"
+      },
+      "governance": [
+        {
+          "preposition": "mit",
+          "case": "Dativ"
+        }
+      ],
+      "translationsUk": [
+        "займатися чимось",
+        "опрацьовувати тему"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "робота з темами",
+      "surfaceForms": [
+        "sich intensiv mit KI beschäftigt",
+        "beschäftigt mit dem Thema"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-einbringen",
+      "lemma": "einbringen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "brachte ein",
+        "perfect": "hat eingebracht"
+      },
+      "translationsUk": [
+        "вносити",
+        "пропонувати до обговорення"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "робота з темами",
+      "surfaceForms": [
+        "einbringen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-erarbeiten",
+      "lemma": "erarbeiten",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "erarbeitete",
+        "perfect": "hat erarbeitet"
+      },
+      "translationsUk": [
+        "розробляти",
+        "напрацьовувати"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "робота з темами",
+      "surfaceForms": [
+        "erarbeiten"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-ergaenzen",
+      "lemma": "ergänzen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "ergänzte",
+        "perfect": "hat ergänzt"
+      },
+      "translationsUk": [
+        "доповнювати"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "робота з темами",
+      "surfaceForms": [
+        "ergänzen",
+        "Ergänzungen",
+        "Ergänzung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 7
+      },
+      "status": "approved",
+      "notes": "У джерелі трапляються також іменникові форми в тій самій комунікативній функції."
+    },
+    {
+      "id": "verb-abstimmen",
+      "lemma": "abstimmen",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "stimmte ab",
+        "perfect": "hat abgestimmt"
+      },
+      "translationsUk": [
+        "узгоджувати",
+        "погоджувати"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "узгодження",
+      "surfaceForms": [
+        "abzustimmen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-zur-verfuegung-stellen",
+      "lemma": "zur Verfügung stellen",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "надавати в розпорядження",
+        "робити доступним"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "узгодження",
+      "surfaceForms": [
+        "zur Verfügung gestellt",
+        "zur Verfügung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 5
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-im-nachgang",
+      "lemma": "im Nachgang",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "після цього",
+        "за підсумками"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "узгодження",
+      "surfaceForms": [
+        "im Nachgang"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-im-vorfeld",
+      "lemma": "im Vorfeld",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "заздалегідь",
+        "на підготовчому етапі"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "узгодження",
+      "surfaceForms": [
+        "im Vorfeld"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 5
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-hand-anlegen",
+      "lemma": "Hand anlegen",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "взятися за доробку",
+        "докласти практичних зусиль"
+      ],
+      "topic": "kommunikation-zusammenarbeit",
+      "cluster": "узгодження",
+      "surfaceForms": [
+        "Hand anzulegen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-finalisieren",
+      "lemma": "finalisieren",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "finalisierte",
+        "perfect": "hat finalisiert"
+      },
+      "translationsUk": [
+        "фіналізувати",
+        "завершувати остаточну версію"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "доробка й завершення",
+      "surfaceForms": [
+        "finalisiert",
+        "final"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-nachjustieren",
+      "lemma": "nachjustieren",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "justierte nach",
+        "perfect": "hat nachjustiert"
+      },
+      "translationsUk": [
+        "додатково коригувати",
+        "підлаштовувати після перевірки"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "доробка й завершення",
+      "surfaceForms": [
+        "nachjustieren",
+        "nachjustiert"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-nachbearbeitungsbedarf",
+      "lemma": "Nachbearbeitungsbedarf",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "translationsUk": [
+        "потреба в доопрацюванні"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "доробка й завершення",
+      "surfaceForms": [
+        "Nachbearbeitungsbedarf"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-korrektur",
+      "lemma": "Korrektur",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Korrekturen",
+      "translationsUk": [
+        "виправлення",
+        "корекція"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "доробка й завершення",
+      "surfaceForms": [
+        "Korrektur"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-strukturiert",
+      "lemma": "strukturiert",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "структурований"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "структурування роботи",
+      "surfaceForms": [
+        "strukturiert",
+        "strukturierten"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 6
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-geruest",
+      "lemma": "Gerüst",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "plural": "Gerüste",
+      "translationsUk": [
+        "каркас",
+        "структурна основа"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "структурування роботи",
+      "surfaceForms": [
+        "Gerüst"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-ablauf",
+      "lemma": "Ablauf",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Abläufe",
+      "translationsUk": [
+        "процес",
+        "послідовність дій"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "структурування роботи",
+      "surfaceForms": [
+        "Ablauf"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-reihenfolge",
+      "lemma": "Reihenfolge",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Reihenfolgen",
+      "translationsUk": [
+        "послідовність",
+        "порядок"
+      ],
+      "topic": "projekte-prozesse",
+      "cluster": "структурування роботи",
+      "surfaceForms": [
+        "Reihenfolge"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-qualitaet",
+      "lemma": "Qualität",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Qualitäten",
+      "translationsUk": [
+        "якість"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "якість і зрозумілість",
+      "surfaceForms": [
+        "Qualität"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": "Додано через контекст професійної оцінки навчальних відео."
+    },
+    {
+      "id": "noun-qualitaetssteigerung",
+      "lemma": "Qualitätssteigerung",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "plural": "Qualitätssteigerungen",
+      "translationsUk": [
+        "підвищення якості"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "якість і зрозумілість",
+      "surfaceForms": [
+        "Qualitätssteigerung"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-nachvollziehbarkeit",
+      "lemma": "Nachvollziehbarkeit",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "translationsUk": [
+        "зрозумілість",
+        "простежуваність логіки"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "якість і зрозумілість",
+      "surfaceForms": [
+        "Nachvollziehbarkeit",
+        "nachzuvollziehen",
+        "nachvollziehbare",
+        "nachvollziehbar"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 5
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-unbedarft",
+      "lemma": "unbedarft",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "недосвідчений",
+        "непідготовлений"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "якість і зрозумілість",
+      "surfaceForms": [
+        "unbedarften",
+        "unbedarfter"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-sperrig",
+      "lemma": "sperrig",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "громіздкий",
+        "незручний для сприйняття"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "якість і зрозумілість",
+      "surfaceForms": [
+        "sperrig",
+        "sperrigen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 2
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-animieren",
+      "lemma": "animieren",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "animierte",
+        "perfect": "hat animiert"
+      },
+      "translationsUk": [
+        "спонукати",
+        "мотивувати до дії"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "вплив і результат",
+      "surfaceForms": [
+        "animieren"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "verb-ableiten",
+      "lemma": "ableiten",
+      "partOfSpeech": "verb",
+      "forms": {
+        "preterite": "leitete ab",
+        "perfect": "hat abgeleitet"
+      },
+      "translationsUk": [
+        "виводити",
+        "робити висновок",
+        "отримувати на основі чогось"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "вплив і результат",
+      "surfaceForms": [
+        "ableiten"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-verpflichtend",
+      "lemma": "verpflichtend",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "обов’язковий"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "обов’язковість і можливість",
+      "surfaceForms": [
+        "verpflichtend"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "adjective-machbar",
+      "lemma": "machbar",
+      "partOfSpeech": "adjective",
+      "translationsUk": [
+        "здійсненний",
+        "технічно можливий"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "обов’язковість і можливість",
+      "surfaceForms": [
+        "machbar"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 3
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-nice-to-have",
+      "lemma": "nice to have",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "необов’язкова, але бажана річ",
+        "приємне доповнення"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "обов’язковість і можливість",
+      "surfaceForms": [
+        "nice to have"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "phrase-unabhaengig-voneinander",
+      "lemma": "unabhängig voneinander",
+      "partOfSpeech": "phrase",
+      "translationsUk": [
+        "незалежно одне від одного"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "обов’язковість і можливість",
+      "surfaceForms": [
+        "unabhängig voneinander"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    },
+    {
+      "id": "noun-innovationszyklus",
+      "lemma": "Innovationszyklus",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "plural": "Innovationszyklen",
+      "translationsUk": [
+        "інноваційний цикл"
+      ],
+      "topic": "allgemein-abstrakt",
+      "cluster": "зміни й розвиток",
+      "surfaceForms": [
+        "Innovationszyklen"
+      ],
+      "manualSourceCounts": {},
+      "sourceCounts": {
+        "ki-kompetenzteam-2026-07-14": 1
+      },
+      "status": "approved",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "topics": [
+    {"id":"entscheidungen-bewertung","titleDe":"Entscheidungen und Bewertung","titleUk":"Рішення та оцінювання","order":10},
+    {"id":"daten-ki","titleDe":"Daten und KI","titleUk":"Дані та штучний інтелект","order":20},
+    {"id":"projekte-prozesse","titleDe":"Projekte und Prozesse","titleUk":"Проєкти та процеси","order":30},
+    {"id":"kommunikation-zusammenarbeit","titleDe":"Kommunikation und Zusammenarbeit","titleUk":"Комунікація та співпраця","order":40},
+    {"id":"unternehmen-wirtschaft","titleDe":"Unternehmen und Wirtschaft","titleUk":"Підприємство та економіка","order":50},
+    {"id":"recht-compliance","titleDe":"Recht, Datenschutz und Compliance","titleUk":"Право, захист даних і комплаєнс","order":60},
+    {"id":"it-software","titleDe":"IT und Software","titleUk":"ІТ та програмне забезпечення","order":70},
+    {"id":"arbeit-karriere","titleDe":"Arbeit und Karriere","titleUk":"Робота та кар’єра","order":80},
+    {"id":"gesellschaft-politik","titleDe":"Gesellschaft und Politik","titleUk":"Суспільство та політика","order":90},
+    {"id":"gesundheit","titleDe":"Gesundheit","titleUk":"Здоров’я","order":100},
+    {"id":"allgemein-abstrakt","titleDe":"Allgemeine abstrakte Begriffe","titleUk":"Загальна абстрактна лексика","order":110}
+  ]
+}

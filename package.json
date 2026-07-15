@@ -1,0 +1,14 @@
+{
+  "name": "deutsch-personal-vocabulary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "File-based German–Ukrainian vocabulary workflow for Codex",
+  "scripts": {
+    "recount": "node scripts/recount.mjs",
+    "validate": "node scripts/validate.mjs",
+    "generate": "node scripts/generate.mjs",
+    "check": "npm run recount && npm run validate && npm run generate"
+  },
+  "engines": {"node": ">=20"}
+}
